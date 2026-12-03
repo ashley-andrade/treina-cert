@@ -16,7 +16,9 @@ Empresas que realizam treinamentos periódicos enfrentam dificuldades para organ
 ### Fontes:
 artg. 3 - https://tmss.com.br/10-erros-comuns-na-gestao-de-treinamentos-e-por-que-eles-comprometem-seus-resultados/
 
-Onde a planilha deixa de funcionar? https://joinrh.com.br/blog/planilha-de-controle-de-treinamentos/
+Onde a planilha deixa de funcionar? - https://joinrh.com.br/blog/planilha-de-controle-de-treinamentos/
+
+Riscos - https://www.sstonline.com.br/lista-de-presenca-em-treinamento/
 
 ---
 
