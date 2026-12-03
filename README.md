@@ -13,6 +13,9 @@
 
 Empresas que realizam treinamentos periódicos enfrentam dificuldades para organizar listas de presença, armazenar evidências de participação e acompanhar a regularidade das capacitações obrigatórias.
 
+### Fontes:
+https://tmss.com.br/10-erros-comuns-na-gestao-de-treinamentos-e-por-que-eles-comprometem-seus-resultados/ artg. 3
+
 ---
 
 ## Propostas
