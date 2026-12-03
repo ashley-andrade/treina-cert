@@ -27,10 +27,7 @@ Onde a planilha deixa de funcionar? https://joinrh.com.br/blog/planilha-de-contr
 Empresas de pequeno, médio e grande porte que realizam treinamentos internos e precisam manter registros organizados das capacitações de seus colaboradores.
 
 - Departamentos de Recursos Humanos (RH);
-- Setores de Segurança do Trabalho (SST);
-- Gestão da Qualidade (SGQ);
 - Empresas que realizam treinamentos obrigatórios e periódicos;
-- Instrutores e responsáveis pela capacitação de equipes.
 
 ### 2. Problema
 
@@ -122,10 +119,9 @@ Empresas de pequeno, médio e grande porte que realizam treinamentos internos e 
 
 | Etapa | Funcionalidades |
 |---|---|
-| **MVP** | Lista de presença virtual e armazenamento dos registros. |
-| **Versão 2** | Cadastro de colaboradores e associação aos treinamentos. |
-| **Versão 3** | Histórico individual, certificados e controle de validade. |
-| **Versão 4** | Dashboard do RH, relatórios e alertas de vencimento. |
+| **MVP** | Lista de presença virtual com os colaboradores cadastrados e armazenamento dos registros. |
+| **Versão 2** | Histórico individual, certificados e controle de validade. |
+| **Versão 3** | Dashboard do RH, relatórios e alertas de vencimento. |
 
 ---
 
