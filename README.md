@@ -125,19 +125,28 @@ Empresas de pequeno, médio e grande porte que realizam treinamentos internos e 
 
 ---
 
+
+
+
+
+
 #Antes
 <img width="780" height="475" alt="image" src="https://github.com/user-attachments/assets/8f06b6d5-29bf-49b8-b5ae-41852fd82440" />
+
 <img width="738" height="490" alt="image" src="https://github.com/user-attachments/assets/ca9bd3ab-c0b4-42fe-861f-e4155068c699" />
 
 
 
 
 #Depois
-<img width="1915" height="897" alt="{C63654C0-B46B-4890-ACE6-BA5B861A90FC}" src="https://github.com/user-
-  attachments/assets/63e9000f-15c5-4d51-a572-084f736d2204" />
+<img width="1915" height="897" alt="{C63654C0-B46B-4890-ACE6-BA5B861A90FC}" src="https://github.com/user-attachments/assets/63e9000f-15c5-4d51-a572-084f736d2204" />
+
 <img width="1903" height="898" alt="{0B02E039-BA04-41FA-A7A0-7AC03A28917F}" src="https://github.com/user-attachments/assets/527eb086-2e05-4661-886f-0f888d845ff8" />
+
 <img width="1892" height="894" alt="{52C6C4EC-7C9E-42B8-8007-2356D55779AB}" src="https://github.com/user-attachments/assets/c3d04a1c-b402-4418-ac8d-649bc067a7b2" />
+
 <img width="1901" height="893" alt="{345F597E-CDB5-441F-A2A3-05AE2F4946CD}" src="https://github.com/user-attachments/assets/b544c134-8ef1-4e2d-9272-bec5b14611b5" />
+
 
 
 
