@@ -1,11 +1,3 @@
-<<<<<<< HEAD
-# TreinaCert
-
-`npm install` e `npm start`, depois abra http://localhost:4200
-
-MVP: colaboradores, treinamentos, lista de presença e consulta de listas.
-Dados em localStorage (`src/app/store.ts`).
-=======
 # TreinaCert - Gestão e Registro de Treinamentos Corporativos
 
 > Lista de presença digital para treinamentos corporativos, com evolução para gestão de capacitações e controle de vencimentos.
